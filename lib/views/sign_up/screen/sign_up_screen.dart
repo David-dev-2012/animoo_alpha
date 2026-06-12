@@ -91,7 +91,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 SizedBox(height: 12.h),
-                const LogoHeader(),
+                Align(alignment:Alignment.center ,child: const LogoHeader()),   
                 SizedBox(height: 12.h),
                 Center(
                   child: Text('Sign Up', style: AppStyles.screenTitle),
